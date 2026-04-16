@@ -1,36 +1,43 @@
 import SwiftUI
-import FirebaseCore
-import FirebaseAppCheck
 
-class AppDelegate: NSObject, UIApplicationDelegate {}
+import FirebaseCore
+
+
+
+class AppDelegate: NSObject, UIApplicationDelegate {
+
+    func application(_ application: UIApplication,
+
+                     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
+
+        FirebaseApp.configure()
+
+        print("✅ Firebase berhasil terhubung!")
+
+        return true
+
+    }
+
+}
+
+
 
 @main
-struct YourApp: App {
-  @UIApplicationDelegateAdaptor(AppDelegate.self) var delegate
 
-  init() {
-    #if DEBUG
-    AppCheck.setAppCheckProviderFactory(AppCheckDebugProviderFactory())
-    #endif
+struct L25020028_ToDoAppApp: App {
 
-    if let path = Bundle.main.path(forResource: "GoogleService-Info", ofType: "plist"),
-       let options = FirebaseOptions(contentsOfFile: path) {
-      FirebaseApp.configure(options: options)
-    } else {
-      FirebaseApp.configure()
-      print("[Firebase] WARNING: GoogleService-Info.plist not found in Bundle.main (add it to Copy Bundle Resources, or this may be a SwiftUI Preview).")
+    @UIApplicationDelegateAdaptor(AppDelegate.self) var delegate
+
+
+
+    var body: some Scene {
+
+        WindowGroup {
+
+            ContentView()
+
+        }
+
     }
 
-    #if DEBUG
-    let pid = FirebaseApp.app()?.options.projectID ?? "nil"
-    print("[Firebase] Configured projectID=\(pid)")
-    print("[App Check DEBUG] First run: copy the **App Check debug token** from the console into Firebase Console → App Check → your iOS app → Manage debug tokens. Or turn OFF App Check enforcement for Firestore while testing.")
-    #endif
-  }
-
-  var body: some Scene {
-    WindowGroup {
-      ContentView()
-    }
-  }
 }

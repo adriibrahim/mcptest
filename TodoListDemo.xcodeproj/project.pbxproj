@@ -11,6 +11,8 @@
 		0B26274B2F8F6A6500248F6F /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 0B26274A2F8F6A6500248F6F /* FirebaseAuth */; };
 		0B26274D2F8F6A6500248F6F /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 0B26274C2F8F6A6500248F6F /* FirebaseFirestore */; };
 		0B26274E2F8F6A6500248F6F /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 0B26274F2F8F6A6500248F6F /* FirebaseAppCheck */; };
+		0B8C29932F9085A600C17420 /* Todoviewmodel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8C29922F9085A600C17420 /* Todoviewmodel.swift */; };
+		0B8C29952F9085D900C17420 /* ToDoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8C29942F9085D900C17420 /* ToDoItem.swift */; };
 		0BBD32682F7DFC72000C5A3B /* TodoListDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BBD32672F7DFC72000C5A3B /* TodoListDemoApp.swift */; };
 		0BBD326A2F7DFC72000C5A3B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BBD32692F7DFC72000C5A3B /* ContentView.swift */; };
 		0BBD326C2F7DFC79000C5A3B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0BBD326B2F7DFC79000C5A3B /* Assets.xcassets */; };
@@ -42,6 +44,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0B8C29922F9085A600C17420 /* Todoviewmodel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Todoviewmodel.swift; sourceTree = "<group>"; };
+		0B8C29942F9085D900C17420 /* ToDoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDoItem.swift; sourceTree = "<group>"; };
 		0BBD32642F7DFC72000C5A3B /* TodoListDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TodoListDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0BBD32672F7DFC72000C5A3B /* TodoListDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoListDemoApp.swift; sourceTree = "<group>"; };
 		0BBD32692F7DFC72000C5A3B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -114,6 +118,8 @@
 				0BE9D3402F8754F000F4B774 /* GoogleService-Info.plist */,
 				0BBD32672F7DFC72000C5A3B /* TodoListDemoApp.swift */,
 				0BBD32692F7DFC72000C5A3B /* ContentView.swift */,
+				0B8C29922F9085A600C17420 /* Todoviewmodel.swift */,
+				0B8C29942F9085D900C17420 /* ToDoItem.swift */,
 				0BE9D3442F8754F200F4B776 /* TaskStore.swift */,
 				0BBD326B2F7DFC79000C5A3B /* Assets.xcassets */,
 				0BBD32702F7DFC79000C5A3B /* Persistence.swift */,
@@ -291,6 +297,8 @@
 			files = (
 				0BBD32742F7DFC79000C5A3B /* TodoListDemo.xcdatamodeld in Sources */,
 				0BBD32712F7DFC79000C5A3B /* Persistence.swift in Sources */,
+				0B8C29952F9085D900C17420 /* ToDoItem.swift in Sources */,
+				0B8C29932F9085A600C17420 /* Todoviewmodel.swift in Sources */,
 				0BBD326A2F7DFC72000C5A3B /* ContentView.swift in Sources */,
 				0BE9D3452F8754F200F4B776 /* TaskStore.swift in Sources */,
 				0BBD32682F7DFC72000C5A3B /* TodoListDemoApp.swift in Sources */,
